@@ -1,0 +1,17 @@
+{
+  "name": "telegram-stream-bot",
+  "version": "1.0.0",
+  "description": "Telegram Live Stream Bot — Push live streams to Telegram channels via FFmpeg RTMP",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
